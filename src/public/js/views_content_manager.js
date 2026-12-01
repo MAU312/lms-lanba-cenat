@@ -1578,7 +1578,7 @@ function renderQuestionForm(container, {
         const questionType = q.question_type;
         const showOptions = questionType !== 'short_answer';
         return `
-            <div class="question-row bg-white/70 border border-green-200 rounded-lg p-3 space-y-2" data-q-index="${qIndex}">
+            <div class="question-row bg-white border border-green-200 rounded-lg p-3 space-y-2" data-q-index="${qIndex}">
                 <div class="flex items-start gap-2 flex-wrap">
                     <span class="text-sm font-semibold text-gray-500 mt-2">${qIndex + 1}.</span>
                     <input type="text" aria-label="${escapeAttr(t('contentManager.quiz.question_aria', { n: qIndex + 1 }))}" class="question-text flex-1 min-w-[10rem] px-3 py-2 border border-gray-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-cenat-green" placeholder="${t('contentManager.quiz.question_placeholder')}" value="${escapeAttr(q.text || '')}">
