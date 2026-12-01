@@ -14,7 +14,7 @@
   <img alt="Express" src="https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white">
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-3-38BDF8?logo=tailwindcss&logoColor=white">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-549%20passing-brightgreen">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-562%20passing-brightgreen">
   <img alt="Uso" src="https://img.shields.io/badge/uso-académico%20%2F%20institucional-lightgrey">
 </p>
 
@@ -169,7 +169,22 @@ npm start       # modo normal
 
 La app queda disponible en `http://localhost:3000` (o el puerto que definas en `PORT`).
 
-> **Nota:** la carpeta `uploads/` no viaja en el repositorio (está en `.gitignore`). El servidor crea las subcarpetas vacías automáticamente al arrancar; si necesitas los archivos de ejemplo (videos, PDFs, miniaturas) de otra instalación, cópialos manualmente.
+### Cuentas de demostración
+
+La base de datos de `database/cenat1.sql` trae cuentas de ejemplo con datos ficticios. Todas usan la contraseña **`Demo1234!`**:
+
+| Rol | Correo |
+|---|---|
+| Administrador | `adminlms@cenat.com` |
+| Profesor (con acceso de administrador) | `patricia.solano@correo.com` |
+| Profesor | `luis.fernandez@correo.com` (asignado al curso "Demo Completo") |
+| Estudiante | `estudiantelms@cenat.com` |
+
+El curso **"Demo Completo: Todas las Funcionalidades"** reúne un ejemplo de cada tipo de contenido, además de módulos con cursos anidados.
+
+> **Importante:** antes de usar la plataforma en producción, cambia estas contraseñas o desactiva las cuentas de ejemplo desde Gestión de Usuarios.
+
+> **Nota:** la carpeta `uploads/` no viaja en el repositorio de GitHub (está en `.gitignore`). El servidor crea las subcarpetas vacías automáticamente al arrancar; sin ella, las miniaturas y archivos de los cursos de ejemplo aparecen vacíos. La copia de entrega del proyecto sí incluye `uploads/` con los archivos del curso de demostración.
 
 ## Variables de entorno
 
@@ -195,7 +210,7 @@ Definidas en `.env` (ver [`.env.example`](.env.example)):
 
 ## Pruebas automatizadas
 
-549 pruebas con el test runner nativo de Node (`node --test`), que mockean modelos y el pool de MySQL — **no requieren una base de datos real corriendo**:
+562 pruebas con el test runner nativo de Node (`node --test`), que mockean modelos y el pool de MySQL — **no requieren una base de datos real corriendo**:
 
 ```bash
 npm test
